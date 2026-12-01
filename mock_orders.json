@@ -1,0 +1,74 @@
+[
+  {
+    "order_id": "RO-2023-001",
+    "device_model": "X200",
+    "fault_desc": "机器开机无反应，电源指示灯不亮，客户说昨天还好好的。",
+    "repair_action": "检查发现电源模块保险丝烧断，更换了新的电源模块，测试开机正常。"
+  },
+  {
+    "order_id": "RO-2023-002",
+    "device_model": "Y500",
+    "fault_desc": "打印出来的纸张有黑色条纹，连续几张都有。",
+    "repair_action": "1清洁了定影膜，发现是碳粉结块粘在定影膜上，清理后打印效果恢复正常。"
+  },
+  {
+    "order_id": "RO-2023-003",
+    "device_model": "K100",
+    "fault_desc": "空调制冷效果差，出风口温度偏高。",
+    "repair_action": "检测为制冷剂泄漏，补充制冷剂并检漏后，制冷恢复正常。"
+  },
+  {
+    "order_id": "RO-2023-004",
+    "device_model": "W800",
+    "fault_desc": "洗衣机脱水时震动剧烈，有异响。",
+    "repair_action": "检查发现减震器老化，更换新减震器后，脱水平稳无异响。"
+  },
+  {
+    "order_id": "RO-2023-005",
+    "device_model": "R300",
+    "fault_desc": "冰箱冷藏室不制冷，冷冻室正常。",
+    "repair_action": "排查为风门电机故障，更换电机后，冷藏室温度恢复正常。"
+  },
+  {
+    "order_id": "RO-2023-006",
+    "device_model": "M200",
+    "fault_desc": "微波炉加热时打火，有焦糊味。",
+    "repair_action": "发现云母片烧焦碳化，更换云母片后，加热正常无打火。"
+  },
+  {
+    "order_id": "RO-2023-007",
+    "device_model": "D600",
+    "fault_desc": "洗碗机运行中途报错，无法排水。",
+    "repair_action": "清理排水泵滤网堵塞物，疏通排水管后，机器运行正常。"
+  },
+  {
+    "order_id": "RO-2023-008",
+    "device_model": "H900",
+    "fault_desc": "电热水器加热慢，水温上不去。",
+    "repair_action": "检测为加热管结垢严重，除垢并更换镁棒后，加热速度恢复。"
+  },
+  {
+    "order_id": "RO-2023-009",
+    "device_model": "V100",
+    "fault_desc": "吸尘器吸力明显减弱，噪音变大。",
+    "repair_action": "清理尘杯及滤网积灰，疏通风道后，吸力恢复正常。"
+  },
+  {
+    "order_id": "RO-2023-010",
+    "device_model": "T400",
+    "fault_desc": "电视机开机有声音无图像，黑屏。",
+    "repair_action": "检查为背光灯条损坏，更换灯条后，图像显示正常。"
+  },
+  {
+    "order_id": "RO-2023-011",
+    "device_model": "F500",
+    "fault_desc": "电风扇转动无力，转速很慢。",
+    "repair_action": "检测为启动电容容量衰减，更换同规格电容后，转速正常。"
+  },
+  {
+    "order_id": "RO-2023-012",
+    "device_model": "P700",
+    "fault_desc": "电饭煲煮饭夹生，保温效果差。",
+    "repair_action": "发现内锅底部变形导致接触不良，更换内锅后，煮饭正常。"
+  }
+]

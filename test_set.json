@@ -1,0 +1,34 @@
+[
+  {
+    "question": "X200 的机器不开机一般是哪里的问题？",
+    "expected_order_id": "RO-2023-001"
+  },
+  {
+    "question": "打印出黑条怎么修？",
+    "expected_order_id": "RO-2023-002"
+  },
+  {
+    "question": "空调不制冷一般有哪些原因？",
+    "expected_order_id": "RO-2023-003"
+  },
+  {
+    "question": "洗衣机脱水时震动剧烈，有异响怎么办？",
+    "expected_order_id": "RO-2023-004"
+  },
+  {
+    "question": "冰箱冷藏室不制冷，冷冻室正常怎么办？",
+    "expected_order_id": "RO-2023-005"
+  },
+  {
+    "question": "微波炉加热时打火，有焦糊味怎么办？",
+    "expected_order_id": "RO-2023-006"
+  },
+  {
+    "question": "洗碗机运行中途报错，无法排水怎么办？",
+    "expected_order_id": "RO-2023-007"
+  },
+  {
+    "question": "电热水器加热慢，水温上不去怎么办？",
+    "expected_order_id": "RO-2023-008"
+  }
+]
